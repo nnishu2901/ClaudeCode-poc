@@ -17,4 +17,4 @@ venv/
 .DS_Store
 
 # Data files
-resources/
+resources/input/
